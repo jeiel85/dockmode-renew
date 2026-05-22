@@ -1,0 +1,6 @@
+{
+  "name": "DockMode",
+  "description": "Landscape stand-by clock and ambient calendar dashboard while charging.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
